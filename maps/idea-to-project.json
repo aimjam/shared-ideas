@@ -1,0 +1,261 @@
+{
+  "format": "aimm/2",
+  "title": "Turn an Idea into a Real Project",
+  "schema": {
+    "attrs": {
+      "Status": {
+        "type": "select",
+        "show": true,
+        "color": "#067569",
+        "options": [
+          "Open",
+          "Doing",
+          "Done",
+          "Waiting"
+        ],
+        "optionColors": {
+          "Done": "#078265",
+          "Doing": "#2563eb",
+          "Waiting": "#b45309",
+          "Open": "#64748b"
+        }
+      }
+    }
+  },
+  "root": {
+    "id": "idea-to-project-40",
+    "text": "Turn an Idea into a Real Project",
+    "note": "Test an idea with one person before you spend a month building it. Set a clear rule for what to do next.",
+    "notePinned": true,
+    "children": [
+      {
+        "id": "idea-to-project-1",
+        "text": "Start here",
+        "style": {
+          "color": "#2563eb"
+        },
+        "children": [
+          {
+            "id": "idea-to-project-2",
+            "text": "Name one person, one frustration and the smallest thing they could try this week.",
+            "children": []
+          },
+          {
+            "id": "idea-to-project-3",
+            "text": "Select “Your turn”. Copy and paste the branch, rename the copy and fill it in.",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "idea-to-project-4",
+        "text": "Example · A seed swap on our street",
+        "style": {
+          "color": "#058267"
+        },
+        "children": [
+          {
+            "id": "idea-to-project-5",
+            "text": "First test · one box on one porch",
+            "meta": {
+              "attrs": {
+                "Status": "Done"
+              }
+            },
+            "children": [
+              {
+                "id": "idea-to-project-6",
+                "text": "Put out ten labelled seed packets on Saturday.",
+                "children": []
+              },
+              {
+                "id": "idea-to-project-7",
+                "text": "Invite five neighbours to take one and leave one.",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "idea-to-project-8",
+            "text": "Why try it?",
+            "children": [
+              {
+                "id": "idea-to-project-9",
+                "text": "Gardeners have leftover seeds. Buying full packets for one pot feels wasteful.",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "idea-to-project-10",
+            "text": "Decide before starting",
+            "children": [
+              {
+                "id": "idea-to-project-11",
+                "text": "If three people trade, try a second Saturday.",
+                "children": []
+              },
+              {
+                "id": "idea-to-project-12",
+                "text": "If fewer do, ask two neighbours what got in the way.",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "idea-to-project-13",
+            "text": "What actually happened",
+            "children": [
+              {
+                "id": "idea-to-project-14",
+                "text": "Four people took seeds. Only two left a packet.",
+                "children": []
+              },
+              {
+                "id": "idea-to-project-15",
+                "text": "One visitor had spare pots but no seeds.",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "idea-to-project-16",
+            "text": "Next step · test a wider invitation",
+            "meta": {
+              "attrs": {
+                "Status": "Doing"
+              }
+            },
+            "children": [
+              {
+                "id": "idea-to-project-17",
+                "text": "Ask both visitors what they could share.",
+                "children": []
+              },
+              {
+                "id": "idea-to-project-18",
+                "text": "Try “seeds, pots or labels” on the next sign. Count exchanges again.",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "idea-to-project-19",
+            "text": "Later, if the test works",
+            "children": [
+              {
+                "id": "idea-to-project-20",
+                "text": "Ask the library to host a monthly box.",
+                "children": []
+              },
+              {
+                "id": "idea-to-project-21",
+                "text": "Wait on the website until someone needs it.",
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "idea-to-project-22",
+        "text": "Your turn",
+        "style": {
+          "color": "#b45309"
+        },
+        "collapsed": true,
+        "children": [
+          {
+            "id": "idea-to-project-23",
+            "text": "Who is this for and what is hard today?",
+            "children": []
+          },
+          {
+            "id": "idea-to-project-24",
+            "text": "My first test",
+            "children": [
+              {
+                "id": "idea-to-project-25",
+                "text": "What can one person try this week?",
+                "children": []
+              },
+              {
+                "id": "idea-to-project-26",
+                "text": "How much time and money will I risk?",
+                "children": []
+              },
+              {
+                "id": "idea-to-project-27",
+                "text": "What can wait?",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "idea-to-project-28",
+            "text": "My decision rule",
+            "children": [
+              {
+                "id": "idea-to-project-29",
+                "text": "What will I count?",
+                "children": []
+              },
+              {
+                "id": "idea-to-project-30",
+                "text": "What result means continue, change or stop?",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "idea-to-project-31",
+            "text": "What happened",
+            "children": [
+              {
+                "id": "idea-to-project-32",
+                "text": "What did I observe?",
+                "children": []
+              },
+              {
+                "id": "idea-to-project-33",
+                "text": "What did someone say?",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "idea-to-project-34",
+            "text": "My next move",
+            "children": [
+              {
+                "id": "idea-to-project-35",
+                "text": "Continue, change or stop? Why?",
+                "children": []
+              },
+              {
+                "id": "idea-to-project-36",
+                "text": "Who will do what, by when?",
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "idea-to-project-37",
+        "text": "Try it with AI",
+        "style": {
+          "color": "#7c3aed"
+        },
+        "collapsed": true,
+        "children": [
+          {
+            "id": "idea-to-project-38",
+            "text": "Work only in my copy. Help me design a tiny test I can finish this week. Ask who it helps and what I can spend. Let me choose a decision rule before we start. Leave the results empty until I report back.",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,263 +1,227 @@
 {
   "format": "aimm/2",
-  "title": "Look back on the week",
+  "title": "End Your Week with a Clear Plan",
   "schema": {
     "attrs": {
+      "Status": {
+        "type": "select",
+        "show": true,
+        "color": "#067569",
+        "options": [
+          "Open",
+          "Doing",
+          "Done",
+          "Waiting"
+        ],
+        "optionColors": {
+          "Done": "#078265",
+          "Doing": "#2563eb",
+          "Waiting": "#b45309",
+          "Open": "#64748b"
+        }
+      },
       "Keep": {
-        "color": "#16a34a"
+        "show": true,
+        "color": "#078265"
       }
     }
   },
   "root": {
-    "text": "Look back on the week",
-    "note": "Copy the branch of a week, answer in one line each, and let your AI ask you back.",
+    "id": "look-back-on-the-week-33",
+    "text": "End Your Week with a Clear Plan",
+    "note": "Spot what drained your time this week and put one change on Monday’s calendar.",
+    "notePinned": true,
     "children": [
       {
-        "text": "Week of (date)",
+        "id": "look-back-on-the-week-1",
+        "text": "Start here",
+        "style": {
+          "color": "#2563eb"
+        },
         "children": [
           {
-            "text": "What went better than expected?",
-            "children": [],
-            "meta": {
-              "attrs": {},
-              "system": {
-                "createdAt": "2026-12-29T07:06:12.968Z",
-                "updatedAt": "2026-12-29T07:06:12.968Z",
-                "createdBy": "ai:claude",
-                "updatedBy": "ai:claude",
-                "revision": 1,
-                "history": [
-                  {
-                    "at": "2026-12-29T07:06:12.968Z",
-                    "by": "ai:claude",
-                    "change": "create"
-                  }
-                ]
-              }
-            },
-            "style": {
-              "color": "#16a34a"
-            },
-            "id": "01MB09XXK8Y0RKH4YK2K44YCR0"
+            "id": "look-back-on-the-week-2",
+            "text": "Start with one moment that felt unexpectedly easy or hard. Give each answer one line.",
+            "children": []
           },
           {
-            "text": "What took longer than it should?",
-            "children": [],
-            "meta": {
-              "attrs": {},
-              "system": {
-                "createdAt": "2026-12-29T07:06:12.968Z",
-                "updatedAt": "2026-12-29T07:06:12.968Z",
-                "createdBy": "ai:claude",
-                "updatedBy": "ai:claude",
-                "revision": 1,
-                "history": [
-                  {
-                    "at": "2026-12-29T07:06:12.968Z",
-                    "by": "ai:claude",
-                    "change": "create"
-                  }
-                ]
-              }
-            },
-            "style": {
-              "color": "#d97706"
-            },
-            "id": "01MB09XXK8HCMBJQR8E13EG9J8"
-          },
-          {
-            "text": "What did I learn that I will need again?",
-            "note": "Add the tag \"Keep\" to the answers worth keeping.",
-            "children": [],
-            "meta": {
-              "attrs": {
-                "Keep": true
-              },
-              "system": {
-                "createdAt": "2026-12-29T07:06:12.968Z",
-                "updatedAt": "2026-12-29T07:06:12.968Z",
-                "createdBy": "ai:claude",
-                "updatedBy": "ai:claude",
-                "revision": 1,
-                "history": [
-                  {
-                    "at": "2026-12-29T07:06:12.968Z",
-                    "by": "ai:claude",
-                    "change": "create"
-                  }
-                ]
-              }
-            },
-            "style": {
-              "color": "#2563eb"
-            },
-            "id": "01MB09XXK8HGHH608XJDYTSE05"
-          },
-          {
-            "text": "What do I stop doing?",
-            "children": [],
-            "meta": {
-              "attrs": {},
-              "system": {
-                "createdAt": "2026-12-29T07:06:12.968Z",
-                "updatedAt": "2026-12-29T07:06:12.968Z",
-                "createdBy": "ai:claude",
-                "updatedBy": "ai:claude",
-                "revision": 1,
-                "history": [
-                  {
-                    "at": "2026-12-29T07:06:12.968Z",
-                    "by": "ai:claude",
-                    "change": "create"
-                  }
-                ]
-              }
-            },
-            "style": {
-              "color": "#dc2626"
-            },
-            "id": "01MB09XXK8XAWJY39XSGG1DH5W"
-          },
-          {
-            "text": "What is the one thing for next week?",
-            "children": [],
-            "meta": {
-              "attrs": {},
-              "system": {
-                "createdAt": "2026-12-29T07:06:12.968Z",
-                "updatedAt": "2026-12-29T07:06:12.968Z",
-                "createdBy": "ai:claude",
-                "updatedBy": "ai:claude",
-                "revision": 1,
-                "history": [
-                  {
-                    "at": "2026-12-29T07:06:12.968Z",
-                    "by": "ai:claude",
-                    "change": "create"
-                  }
-                ]
-              }
-            },
-            "style": {
-              "color": "#7c3aed"
-            },
-            "id": "01MB09XXK8MEAMVS3PG8JKBMZH"
+            "id": "look-back-on-the-week-3",
+            "text": "Select “Your turn”. Copy and paste the branch, rename the copy and fill it in.",
+            "children": []
           }
-        ],
-        "meta": {
-          "attrs": {},
-          "system": {
-            "createdAt": "2026-12-29T07:06:12.968Z",
-            "updatedAt": "2026-12-29T07:06:12.968Z",
-            "createdBy": "ai:claude",
-            "updatedBy": "ai:claude",
-            "revision": 1,
-            "history": [
-              {
-                "at": "2026-12-29T07:06:12.968Z",
-                "by": "ai:claude",
-                "change": "create"
-              }
-            ]
-          }
-        },
-        "style": {},
-        "id": "01MB09XXK8Y6FYP1A95A9S95FV"
+        ]
       },
       {
-        "text": "How to use it with AI",
+        "id": "look-back-on-the-week-4",
+        "text": "Example · A week of constant interruptions",
+        "style": {
+          "color": "#058267"
+        },
         "children": [
           {
-            "text": "Ask: \"Ask me these five questions, one at a time, and write my answers.\"",
-            "children": [],
+            "id": "look-back-on-the-week-5",
+            "text": "Monday, 9 am · protect one hour to write",
             "meta": {
-              "attrs": {},
-              "system": {
-                "createdAt": "2026-12-29T07:06:12.968Z",
-                "updatedAt": "2026-12-29T07:06:12.968Z",
-                "createdBy": "ai:claude",
-                "updatedBy": "ai:claude",
-                "revision": 1,
-                "history": [
-                  {
-                    "at": "2026-12-29T07:06:12.968Z",
-                    "by": "ai:claude",
-                    "change": "create"
-                  }
-                ]
+              "attrs": {
+                "Status": "Open"
               }
             },
-            "style": {},
-            "id": "01MB09XXK8SJ8QXJ2DQVMT2G9Q"
+            "children": [
+              {
+                "id": "look-back-on-the-week-6",
+                "text": "Put the phone away and close chat.",
+                "children": []
+              },
+              {
+                "id": "look-back-on-the-week-7",
+                "text": "Finish the opening page before the first call.",
+                "children": []
+              }
+            ]
           },
           {
-            "text": "After a month, ask: \"What keeps coming back?\"",
-            "children": [],
-            "meta": {
-              "attrs": {},
-              "system": {
-                "createdAt": "2026-12-29T07:06:12.968Z",
-                "updatedAt": "2026-12-29T07:06:12.968Z",
-                "createdBy": "ai:claude",
-                "updatedBy": "ai:claude",
-                "revision": 1,
-                "history": [
-                  {
-                    "at": "2026-12-29T07:06:12.968Z",
-                    "by": "ai:claude",
-                    "change": "create"
-                  }
-                ]
-              }
-            },
-            "style": {},
-            "id": "01MB09XXK8JSF7TZNP3YAD8SSC"
-          }
-        ],
-        "meta": {
-          "attrs": {},
-          "system": {
-            "createdAt": "2026-12-29T07:06:12.968Z",
-            "updatedAt": "2026-12-29T07:06:12.968Z",
-            "createdBy": "ai:claude",
-            "updatedBy": "ai:claude",
-            "revision": 1,
-            "history": [
+            "id": "look-back-on-the-week-8",
+            "text": "What went well?",
+            "children": [
               {
-                "at": "2026-12-29T07:06:12.968Z",
-                "by": "ai:claude",
-                "change": "create"
+                "id": "look-back-on-the-week-9",
+                "text": "A rough sketch settled the layout in ten minutes.",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "look-back-on-the-week-10",
+            "text": "What took too long?",
+            "children": [
+              {
+                "id": "look-back-on-the-week-11",
+                "text": "I switched to chat 12 times while drafting.",
+                "children": []
+              },
+              {
+                "id": "look-back-on-the-week-12",
+                "text": "The first page took two afternoons.",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "look-back-on-the-week-13",
+            "text": "Keep one lesson",
+            "children": [
+              {
+                "id": "look-back-on-the-week-14",
+                "text": "Show a sketch before polishing a draft.",
+                "meta": {
+                  "attrs": {
+                    "Keep": true
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "look-back-on-the-week-15",
+            "text": "Stop one habit",
+            "children": [
+              {
+                "id": "look-back-on-the-week-16",
+                "text": "Check messages after a writing block instead of between paragraphs.",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "look-back-on-the-week-17",
+            "text": "Check next Friday",
+            "children": [
+              {
+                "id": "look-back-on-the-week-18",
+                "text": "Did I finish a page before the first call on three days?",
+                "children": []
+              },
+              {
+                "id": "look-back-on-the-week-19",
+                "text": "If not, try a shorter block before breakfast.",
+                "children": []
               }
             ]
           }
+        ]
+      },
+      {
+        "id": "look-back-on-the-week-20",
+        "text": "Your turn",
+        "style": {
+          "color": "#b45309"
         },
-        "style": {},
-        "id": "01MB09XXK8DY3D5EJF68KQC4MY"
-      }
-    ],
-    "meta": {
-      "attrs": {},
-      "system": {
-        "createdAt": "2026-12-29T07:06:12.968Z",
-        "updatedAt": "2026-12-29T07:06:12.968Z",
-        "createdBy": "ai:claude",
-        "updatedBy": "ai:claude",
-        "revision": 1,
-        "history": [
+        "collapsed": true,
+        "children": [
           {
-            "at": "2026-12-29T07:06:12.968Z",
-            "by": "ai:claude",
-            "change": "create"
+            "id": "look-back-on-the-week-21",
+            "text": "Week of …",
+            "children": []
+          },
+          {
+            "id": "look-back-on-the-week-22",
+            "text": "What went better than expected?",
+            "children": []
+          },
+          {
+            "id": "look-back-on-the-week-23",
+            "text": "Where did my time go? Give one example.",
+            "children": []
+          },
+          {
+            "id": "look-back-on-the-week-24",
+            "text": "What should I repeat? Tag the lesson Keep.",
+            "children": []
+          },
+          {
+            "id": "look-back-on-the-week-25",
+            "text": "What will I stop or make smaller?",
+            "children": []
+          },
+          {
+            "id": "look-back-on-the-week-26",
+            "text": "Monday’s first move",
+            "children": [
+              {
+                "id": "look-back-on-the-week-27",
+                "text": "When and where?",
+                "children": []
+              },
+              {
+                "id": "look-back-on-the-week-28",
+                "text": "What will be finished?",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "look-back-on-the-week-29",
+            "text": "On Friday, what evidence will I look for?",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "look-back-on-the-week-30",
+        "text": "Try it with AI",
+        "style": {
+          "color": "#7c3aed"
+        },
+        "collapsed": true,
+        "children": [
+          {
+            "id": "look-back-on-the-week-31",
+            "text": "Work only in my copy. Ask me one question at a time about the week. Use my answers to suggest one change I can try on Monday. Ask when I will do it and how I will know it helped.",
+            "children": []
           }
         ]
       }
-    },
-    "style": {},
-    "id": "01MB09XXK8TKW8WCW9PSY1FFJN"
-  },
-  "groups": [],
-  "relations": [],
-  "views": [],
-  "settings": {},
-  "id": "01MB09XXK8E548FY62M3GE3447"
+    ]
+  }
 }

@@ -1,0 +1,252 @@
+{
+  "format": "aimm/2",
+  "title": "Too Much to Do? Start Here",
+  "schema": {
+    "attrs": {
+      "Status": {
+        "type": "select",
+        "show": true,
+        "color": "#067569",
+        "options": [
+          "Open",
+          "Doing",
+          "Done",
+          "Waiting"
+        ],
+        "optionColors": {
+          "Done": "#078265",
+          "Doing": "#2563eb",
+          "Waiting": "#b45309",
+          "Open": "#64748b"
+        }
+      },
+      "Minutes": {
+        "type": "number",
+        "color": "#2563eb",
+        "show": true
+      }
+    }
+  },
+  "root": {
+    "id": "daily-priorities-35",
+    "text": "Too Much to Do? Start Here",
+    "note": "Turn a messy list into three priorities that fit the time you actually have today.",
+    "notePinned": true,
+    "children": [
+      {
+        "id": "daily-priorities-1",
+        "text": "Start here",
+        "style": {
+          "color": "#2563eb"
+        },
+        "children": [
+          {
+            "id": "daily-priorities-2",
+            "text": "List everything, then subtract meetings and breaks. Pick up to three tasks and leave a buffer.",
+            "children": []
+          },
+          {
+            "id": "daily-priorities-3",
+            "text": "Select “Your turn”. Copy and paste the branch, rename the copy and fill it in.",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "daily-priorities-4",
+        "text": "Example · 90 minutes before the school run",
+        "style": {
+          "color": "#058267"
+        },
+        "children": [
+          {
+            "id": "daily-priorities-5",
+            "text": "1 · Send the revised quote",
+            "meta": {
+              "attrs": {
+                "Minutes": 30,
+                "Status": "Doing"
+              }
+            },
+            "children": [
+              {
+                "id": "daily-priorities-6",
+                "text": "Check the total and email the final PDF. The client needs it today.",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "daily-priorities-7",
+            "text": "2 · Book the bike repair",
+            "meta": {
+              "attrs": {
+                "Minutes": 10,
+                "Status": "Open"
+              }
+            },
+            "children": [
+              {
+                "id": "daily-priorities-8",
+                "text": "Call before the shop closes at noon.",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "daily-priorities-9",
+            "text": "3 · Draft the workshop outline",
+            "meta": {
+              "attrs": {
+                "Minutes": 35,
+                "Status": "Open"
+              }
+            },
+            "children": [
+              {
+                "id": "daily-priorities-10",
+                "text": "Write three headings and an opening question. Stop there.",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "daily-priorities-11",
+            "text": "Time check · 75 planned, 15 spare",
+            "children": [
+              {
+                "id": "daily-priorities-12",
+                "text": "If the quote overruns, draft only the headings.",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "daily-priorities-13",
+            "text": "Move out of today",
+            "children": [
+              {
+                "id": "daily-priorities-14",
+                "text": "Ask Jo to confirm the room.",
+                "meta": {
+                  "attrs": {
+                    "Status": "Waiting"
+                  }
+                },
+                "children": []
+              },
+              {
+                "id": "daily-priorities-15",
+                "text": "Friday · sort receipts in one batch.",
+                "children": []
+              },
+              {
+                "id": "daily-priorities-16",
+                "text": "Drop the slide redesign. The slides already work.",
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daily-priorities-17",
+        "text": "Your turn",
+        "style": {
+          "color": "#b45309"
+        },
+        "collapsed": true,
+        "children": [
+          {
+            "id": "daily-priorities-18",
+            "text": "Available minutes after commitments",
+            "children": []
+          },
+          {
+            "id": "daily-priorities-19",
+            "text": "Brain dump · one task per child node",
+            "children": []
+          },
+          {
+            "id": "daily-priorities-20",
+            "text": "Today · add Minutes and Status",
+            "children": [
+              {
+                "id": "daily-priorities-21",
+                "text": "1 · What becomes costly if I wait?",
+                "children": []
+              },
+              {
+                "id": "daily-priorities-22",
+                "text": "2 · Who is blocked until I act?",
+                "children": []
+              },
+              {
+                "id": "daily-priorities-23",
+                "text": "3 · What meaningful step fits the remaining time?",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "daily-priorities-24",
+            "text": "Check the total",
+            "children": [
+              {
+                "id": "daily-priorities-25",
+                "text": "Subtract the estimates from the available time.",
+                "children": []
+              },
+              {
+                "id": "daily-priorities-26",
+                "text": "What can shrink if something goes wrong?",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "daily-priorities-27",
+            "text": "Off today’s list",
+            "children": [
+              {
+                "id": "daily-priorities-28",
+                "text": "Delegate · to whom?",
+                "children": []
+              },
+              {
+                "id": "daily-priorities-29",
+                "text": "Defer · until when?",
+                "children": []
+              },
+              {
+                "id": "daily-priorities-30",
+                "text": "Drop · what can disappear?",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "daily-priorities-31",
+            "text": "At the end of the day, mark what is done and revisit the rest.",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "daily-priorities-32",
+        "text": "Try it with AI",
+        "style": {
+          "color": "#7c3aed"
+        },
+        "collapsed": true,
+        "children": [
+          {
+            "id": "daily-priorities-33",
+            "text": "Work only in my copy. Ask how much time I have. Help me sort my list by deadline and who is waiting. Fit up to three actions into that time, show the arithmetic and ask what I want to postpone.",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

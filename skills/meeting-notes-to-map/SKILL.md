@@ -1,6 +1,6 @@
 ---
 name: Meeting notes to a map
-description: Turn meeting notes into one tidy branch of the mind map. Use when the user pastes or links notes of a meeting.
+description: Turn rough meeting notes into decisions, tasks and open questions. Flag tasks that still need an owner.
 ---
 
 # Meeting notes to a map

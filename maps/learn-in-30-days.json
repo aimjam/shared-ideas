@@ -1,0 +1,253 @@
+{
+  "format": "aimm/2",
+  "title": "Learn Something New in 30 Days",
+  "schema": {
+    "attrs": {
+      "Status": {
+        "type": "select",
+        "show": true,
+        "color": "#067569",
+        "options": [
+          "Open",
+          "Doing",
+          "Done",
+          "Waiting"
+        ],
+        "optionColors": {
+          "Done": "#078265",
+          "Doing": "#2563eb",
+          "Waiting": "#b45309",
+          "Open": "#64748b"
+        }
+      }
+    }
+  },
+  "root": {
+    "id": "learn-in-30-days-35",
+    "text": "Learn Something New in 30 Days",
+    "note": "Choose a small project, practise in short sessions and prove what you learned on day 30.",
+    "notePinned": true,
+    "children": [
+      {
+        "id": "learn-in-30-days-1",
+        "text": "Start here",
+        "style": {
+          "color": "#2563eb"
+        },
+        "children": [
+          {
+            "id": "learn-in-30-days-2",
+            "text": "Pick one thing you want to show someone. Save an attempt today so you can compare it with day 30.",
+            "children": []
+          },
+          {
+            "id": "learn-in-30-days-3",
+            "text": "Select “Your turn”. Copy and paste the branch, rename the copy and fill it in.",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "learn-in-30-days-4",
+        "text": "Example · Sketch a street from life",
+        "style": {
+          "color": "#058267"
+        },
+        "children": [
+          {
+            "id": "learn-in-30-days-5",
+            "text": "Day 1 · save a 10-minute sketch",
+            "meta": {
+              "attrs": {
+                "Status": "Done"
+              }
+            },
+            "children": [
+              {
+                "id": "learn-in-30-days-6",
+                "text": "My windows lean and the road looks flat.",
+                "children": []
+              },
+              {
+                "id": "learn-in-30-days-7",
+                "text": "Keep this page for the final comparison.",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "learn-in-30-days-8",
+            "text": "Days 2–7 · see shapes",
+            "meta": {
+              "attrs": {
+                "Status": "Done"
+              }
+            },
+            "children": [
+              {
+                "id": "learn-in-30-days-9",
+                "text": "Draw five buildings as boxes. Spend 15 minutes a day.",
+                "children": []
+              },
+              {
+                "id": "learn-in-30-days-10",
+                "text": "Check the verticals against the edge of the page.",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "learn-in-30-days-11",
+            "text": "Days 8–14 · practise depth",
+            "meta": {
+              "attrs": {
+                "Status": "Doing"
+              }
+            },
+            "children": [
+              {
+                "id": "learn-in-30-days-12",
+                "text": "Trace roof lines to a vanishing point on three photos.",
+                "children": []
+              },
+              {
+                "id": "learn-in-30-days-13",
+                "text": "Draw the same corner from memory on day 14.",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "learn-in-30-days-14",
+            "text": "Days 15–21 · get feedback",
+            "meta": {
+              "attrs": {
+                "Status": "Open"
+              }
+            },
+            "children": [
+              {
+                "id": "learn-in-30-days-15",
+                "text": "Draw outside twice. Ask a friend which building looks nearest and why.",
+                "children": []
+              },
+              {
+                "id": "learn-in-30-days-16",
+                "text": "Keep a list of the two most common errors.",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "learn-in-30-days-17",
+            "text": "Days 22–29 · repeat the hard part",
+            "meta": {
+              "attrs": {
+                "Status": "Open"
+              }
+            },
+            "children": [
+              {
+                "id": "learn-in-30-days-18",
+                "text": "Redo the weakest detail for ten minutes, then sketch the whole street.",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "learn-in-30-days-19",
+            "text": "Day 30 · show two pages",
+            "meta": {
+              "attrs": {
+                "Status": "Open"
+              }
+            },
+            "children": [
+              {
+                "id": "learn-in-30-days-20",
+                "text": "Draw the first view again in ten minutes without a photo.",
+                "children": []
+              },
+              {
+                "id": "learn-in-30-days-21",
+                "text": "Compare window angles, depth and what you can now explain.",
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "learn-in-30-days-22",
+        "text": "Your turn",
+        "style": {
+          "color": "#b45309"
+        },
+        "collapsed": true,
+        "children": [
+          {
+            "id": "learn-in-30-days-23",
+            "text": "My project and daily time budget",
+            "children": []
+          },
+          {
+            "id": "learn-in-30-days-24",
+            "text": "Day 1 · save my first attempt",
+            "children": []
+          },
+          {
+            "id": "learn-in-30-days-25",
+            "text": "Days 2–7 · one basic drill and a way to check it",
+            "children": []
+          },
+          {
+            "id": "learn-in-30-days-26",
+            "text": "Days 8–14 · try without instructions",
+            "children": []
+          },
+          {
+            "id": "learn-in-30-days-27",
+            "text": "Days 15–21 · show someone and record feedback",
+            "children": []
+          },
+          {
+            "id": "learn-in-30-days-28",
+            "text": "Days 22–29 · repeat my weakest skill",
+            "children": []
+          },
+          {
+            "id": "learn-in-30-days-29",
+            "text": "Day 30 · the same challenge",
+            "children": [
+              {
+                "id": "learn-in-30-days-30",
+                "text": "What can I do unaided?",
+                "children": []
+              },
+              {
+                "id": "learn-in-30-days-31",
+                "text": "What will I practise next?",
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "learn-in-30-days-32",
+        "text": "Try it with AI",
+        "style": {
+          "color": "#7c3aed"
+        },
+        "collapsed": true,
+        "children": [
+          {
+            "id": "learn-in-30-days-33",
+            "text": "Work only in my copy. Ask what I want to make and how many minutes a day I can spare. Work backwards from a day 30 demonstration. Suggest a small drill for each week and a way I can check my own work.",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

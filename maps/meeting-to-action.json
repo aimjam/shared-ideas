@@ -1,0 +1,241 @@
+{
+  "format": "aimm/2",
+  "title": "Turn Meetings into Action",
+  "schema": {
+    "attrs": {
+      "Status": {
+        "type": "select",
+        "show": true,
+        "color": "#067569",
+        "options": [
+          "Open",
+          "Doing",
+          "Done",
+          "Waiting"
+        ],
+        "optionColors": {
+          "Done": "#078265",
+          "Doing": "#2563eb",
+          "Waiting": "#b45309",
+          "Open": "#64748b"
+        }
+      },
+      "Owner": {
+        "show": true,
+        "color": "#2563eb"
+      },
+      "Due": {
+        "show": true,
+        "color": "#7c3aed"
+      },
+      "Ask": {
+        "show": true,
+        "color": "#b45309"
+      }
+    }
+  },
+  "root": {
+    "id": "meeting-to-action-31",
+    "text": "Turn Meetings into Action",
+    "note": "Separate decisions from discussion. Give each task an owner and a deadline, and flag missing answers.",
+    "notePinned": true,
+    "children": [
+      {
+        "id": "meeting-to-action-1",
+        "text": "Start here",
+        "style": {
+          "color": "#2563eb"
+        },
+        "children": [
+          {
+            "id": "meeting-to-action-2",
+            "text": "Paste your notes into a copy. Mark missing owners with Ask and filter by that tag before you leave.",
+            "children": []
+          },
+          {
+            "id": "meeting-to-action-3",
+            "text": "Select “Your turn”. Copy and paste the branch, rename the copy and fill it in.",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "meeting-to-action-4",
+        "text": "Example · Saturday repair café",
+        "style": {
+          "color": "#058267"
+        },
+        "children": [
+          {
+            "id": "meeting-to-action-5",
+            "text": "Decision · open at 10 am in the library",
+            "meta": {
+              "attrs": {
+                "Status": "Done"
+              }
+            },
+            "children": [
+              {
+                "id": "meeting-to-action-6",
+                "text": "The hall is booked. The library confirmed four tables.",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "meeting-to-action-7",
+            "text": "Tasks",
+            "children": [
+              {
+                "id": "meeting-to-action-8",
+                "text": "Update the poster and remove the old venue.",
+                "meta": {
+                  "attrs": {
+                    "Owner": "Mia",
+                    "Due": "Wednesday",
+                    "Status": "Doing"
+                  }
+                },
+                "children": []
+              },
+              {
+                "id": "meeting-to-action-9",
+                "text": "Send the volunteer rota.",
+                "meta": {
+                  "attrs": {
+                    "Owner": "Sam",
+                    "Due": "Thursday",
+                    "Status": "Open"
+                  }
+                },
+                "children": []
+              },
+              {
+                "id": "meeting-to-action-10",
+                "text": "Bring two extension leads.",
+                "meta": {
+                  "attrs": {
+                    "Ask": true,
+                    "Status": "Waiting"
+                  }
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "meeting-to-action-11",
+            "text": "Open question · who brings the leads?",
+            "children": [
+              {
+                "id": "meeting-to-action-12",
+                "text": "Ask at the volunteer call. No date agreed yet.",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "meeting-to-action-13",
+            "text": "Recap to share",
+            "children": [
+              {
+                "id": "meeting-to-action-14",
+                "text": "Saturday at 10 in the library. Mia updates the poster by Wednesday, Sam sends the rota by Thursday. Who can bring two leads?",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "meeting-to-action-15",
+            "text": "Original notes",
+            "children": [
+              {
+                "id": "meeting-to-action-16",
+                "text": "Hall booked. Library confirmed four tables. Agreed Saturday 10 there. Mia fixes poster by Wed. Sam sends rota by Thu. Need two leads. Anyone?",
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "meeting-to-action-17",
+        "text": "Your turn",
+        "style": {
+          "color": "#b45309"
+        },
+        "collapsed": true,
+        "children": [
+          {
+            "id": "meeting-to-action-18",
+            "text": "Meeting date and subject",
+            "children": []
+          },
+          {
+            "id": "meeting-to-action-19",
+            "text": "Paste notes here",
+            "children": []
+          },
+          {
+            "id": "meeting-to-action-20",
+            "text": "Decisions",
+            "children": [
+              {
+                "id": "meeting-to-action-21",
+                "text": "What did we agree on, and why?",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "meeting-to-action-22",
+            "text": "Tasks",
+            "children": [
+              {
+                "id": "meeting-to-action-23",
+                "text": "One action per node. Add Owner, Due and Status.",
+                "children": []
+              },
+              {
+                "id": "meeting-to-action-24",
+                "text": "Mark missing details with Ask.",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "meeting-to-action-25",
+            "text": "Open questions",
+            "children": [
+              {
+                "id": "meeting-to-action-26",
+                "text": "Who can give us an answer?",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "meeting-to-action-27",
+            "text": "Recap · decision, next steps and one request for help",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "meeting-to-action-28",
+        "text": "Try it with AI",
+        "style": {
+          "color": "#7c3aed"
+        },
+        "collapsed": true,
+        "children": [
+          {
+            "id": "meeting-to-action-29",
+            "text": "Work only in my copy. Turn the notes into Decisions, Tasks and Open questions. Use only stated names and dates. Tag missing details with Ask. Draft a three-sentence recap for me to review.",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

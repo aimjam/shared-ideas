@@ -1,6 +1,6 @@
 ---
 name: Decide with me
-description: Work through one decision on a mind map with the user, one question at a time. Use when the user wants to decide something, compare options, or cannot make up their mind.
+description: Compare your options one question at a time. Capture the trade-offs and your reason for the final choice.
 ---
 
 # Decide with me

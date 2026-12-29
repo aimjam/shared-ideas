@@ -1,885 +1,298 @@
 {
   "format": "aimm/2",
-  "title": "Decide together with AI",
+  "title": "Make a Decision You Can Explain",
   "schema": {
     "attrs": {
-      "Weight": {
-        "type": "number",
-        "color": "#2563eb",
-        "show": true
-      },
-      "Guess": {
-        "color": "#d97706"
-      },
       "Status": {
         "type": "select",
-        "color": "#16a34a",
         "show": true,
+        "color": "#067569",
         "options": [
           "Open",
-          "Decided"
-        ]
+          "Doing",
+          "Done",
+          "Waiting"
+        ],
+        "optionColors": {
+          "Done": "#078265",
+          "Doing": "#2563eb",
+          "Waiting": "#b45309",
+          "Open": "#64748b"
+        }
+      },
+      "Guess": {
+        "show": true,
+        "color": "#b45309"
       }
     }
   },
   "root": {
-    "text": "Decide together with AI",
-    "note": "An example of one decision made with an AI. Change the question to your own, or start a new branch.\n\nIt goes well with the skill \"Decide with me\".",
+    "id": "decide-together-45",
+    "text": "Make a Decision You Can Explain",
+    "note": "Compare the trade-offs, test one assumption and leave with a decision you can defend.",
+    "notePinned": true,
     "children": [
       {
-        "text": "Question: Which side project do I finish this winter?",
-        "note": "One question per branch. If it feels too big, split it.",
+        "id": "decide-together-1",
+        "text": "Start here",
+        "style": {
+          "color": "#2563eb"
+        },
         "children": [
           {
-            "text": "What matters",
-            "note": "The numbers are weights from 0 to 1. Change them, and see whether your favorite option changes.",
-            "children": [
-              {
-                "text": "I still enjoy it in week three",
-                "children": [],
-                "meta": {
-                  "attrs": {
-                    "Weight": 1
-                  },
-                  "system": {
-                    "createdAt": "2026-12-29T07:06:12.959Z",
-                    "updatedAt": "2026-12-29T07:06:12.959Z",
-                    "createdBy": "ai:claude",
-                    "updatedBy": "ai:claude",
-                    "revision": 1,
-                    "history": [
-                      {
-                        "at": "2026-12-29T07:06:12.959Z",
-                        "by": "ai:claude",
-                        "change": "create"
-                      }
-                    ]
-                  }
-                },
-                "style": {},
-                "id": "01MB09XXK45PP0RQPCY6KQDHN3"
-              },
-              {
-                "text": "Someone else can use it",
-                "children": [],
-                "meta": {
-                  "attrs": {
-                    "Weight": 0.7
-                  },
-                  "system": {
-                    "createdAt": "2026-12-29T07:06:12.959Z",
-                    "updatedAt": "2026-12-29T07:06:12.959Z",
-                    "createdBy": "ai:claude",
-                    "updatedBy": "ai:claude",
-                    "revision": 1,
-                    "history": [
-                      {
-                        "at": "2026-12-29T07:06:12.959Z",
-                        "by": "ai:claude",
-                        "change": "create"
-                      }
-                    ]
-                  }
-                },
-                "style": {},
-                "id": "01MB09XXK4TWF5C50PGJVEM69N"
-              },
-              {
-                "text": "It fits into five hours a week",
-                "children": [],
-                "meta": {
-                  "attrs": {
-                    "Weight": 0.6
-                  },
-                  "system": {
-                    "createdAt": "2026-12-29T07:06:12.959Z",
-                    "updatedAt": "2026-12-29T07:06:12.959Z",
-                    "createdBy": "ai:claude",
-                    "updatedBy": "ai:claude",
-                    "revision": 1,
-                    "history": [
-                      {
-                        "at": "2026-12-29T07:06:12.959Z",
-                        "by": "ai:claude",
-                        "change": "create"
-                      }
-                    ]
-                  }
-                },
-                "style": {},
-                "id": "01MB09XXK4XCT7C62FV2N0HP48"
-              },
-              {
-                "text": "I learn something new",
-                "children": [],
-                "meta": {
-                  "attrs": {
-                    "Weight": 0.4
-                  },
-                  "system": {
-                    "createdAt": "2026-12-29T07:06:12.959Z",
-                    "updatedAt": "2026-12-29T07:06:12.959Z",
-                    "createdBy": "ai:claude",
-                    "updatedBy": "ai:claude",
-                    "revision": 1,
-                    "history": [
-                      {
-                        "at": "2026-12-29T07:06:12.959Z",
-                        "by": "ai:claude",
-                        "change": "create"
-                      }
-                    ]
-                  }
-                },
-                "style": {},
-                "id": "01MB09XXK4M83FTVA9B98QQV55"
-              }
-            ],
-            "meta": {
-              "attrs": {},
-              "system": {
-                "createdAt": "2026-12-29T07:06:12.959Z",
-                "updatedAt": "2026-12-29T07:06:12.959Z",
-                "createdBy": "ai:claude",
-                "updatedBy": "ai:claude",
-                "revision": 1,
-                "history": [
-                  {
-                    "at": "2026-12-29T07:06:12.959Z",
-                    "by": "ai:claude",
-                    "change": "create"
-                  }
-                ]
-              }
-            },
-            "style": {
-              "color": "#2563eb"
-            },
-            "id": "01MB09XXK4SE2PY6TN35M5V4W1"
+            "id": "decide-together-2",
+            "text": "Write the choice as a question. Name one condition you refuse to compromise on.",
+            "children": []
           },
           {
+            "id": "decide-together-3",
+            "text": "Select “Your turn”. Copy and paste the branch, rename the copy and fill it in.",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "decide-together-4",
+        "text": "Example · Keep the car or take the train?",
+        "style": {
+          "color": "#058267"
+        },
+        "children": [
+          {
+            "id": "decide-together-5",
+            "text": "The train wins for a two-week trial",
+            "meta": {
+              "attrs": {
+                "Status": "Doing"
+              }
+            },
+            "children": [
+              {
+                "id": "decide-together-6",
+                "text": "Door to door in 42 minutes, with time to read.",
+                "children": []
+              },
+              {
+                "id": "decide-together-7",
+                "text": "Keep the car for late shifts until the trial ends.",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "decide-together-8",
+            "text": "What matters",
+            "children": [
+              {
+                "id": "decide-together-9",
+                "text": "Arrive before 9 even on a rainy morning.",
+                "children": []
+              },
+              {
+                "id": "decide-together-10",
+                "text": "Spend less than $45 a week.",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "decide-together-11",
             "text": "Options",
             "children": [
               {
-                "text": "Photo sorter",
-                "note": "Half done since spring.",
+                "id": "decide-together-12",
+                "text": "Drive · 30–55 minutes",
                 "children": [
                   {
-                    "text": "For",
-                    "children": [
-                      {
-                        "text": "The hard part already works",
-                        "children": [],
-                        "meta": {
-                          "attrs": {},
-                          "system": {
-                            "createdAt": "2026-12-29T07:06:12.959Z",
-                            "updatedAt": "2026-12-29T07:06:12.959Z",
-                            "createdBy": "ai:claude",
-                            "updatedBy": "ai:claude",
-                            "revision": 1,
-                            "history": [
-                              {
-                                "at": "2026-12-29T07:06:12.959Z",
-                                "by": "ai:claude",
-                                "change": "create"
-                              }
-                            ]
-                          }
-                        },
-                        "style": {},
-                        "id": "01MB09XXK4XTW1MJRFXX29HQAD"
-                      },
-                      {
-                        "text": "My family asks for it",
-                        "children": [],
-                        "meta": {
-                          "attrs": {},
-                          "system": {
-                            "createdAt": "2026-12-29T07:06:12.959Z",
-                            "updatedAt": "2026-12-29T07:06:12.959Z",
-                            "createdBy": "ai:claude",
-                            "updatedBy": "ai:claude",
-                            "revision": 1,
-                            "history": [
-                              {
-                                "at": "2026-12-29T07:06:12.959Z",
-                                "by": "ai:claude",
-                                "change": "create"
-                              }
-                            ]
-                          }
-                        },
-                        "style": {},
-                        "id": "01MB09XXK4JWN4TGPTPBKA1P6X"
-                      }
-                    ],
-                    "meta": {
-                      "attrs": {},
-                      "system": {
-                        "createdAt": "2026-12-29T07:06:12.959Z",
-                        "updatedAt": "2026-12-29T07:06:12.959Z",
-                        "createdBy": "ai:claude",
-                        "updatedBy": "ai:claude",
-                        "revision": 1,
-                        "history": [
-                          {
-                            "at": "2026-12-29T07:06:12.959Z",
-                            "by": "ai:claude",
-                            "change": "create"
-                          }
-                        ]
-                      }
-                    },
-                    "style": {},
-                    "id": "01MB09XXK4DQQ0DHNYC7544J13"
+                    "id": "decide-together-13",
+                    "text": "Flexible for late shifts.",
+                    "children": []
                   },
                   {
-                    "text": "Against",
-                    "children": [
-                      {
-                        "text": "The rest is mostly polishing",
-                        "children": [],
-                        "meta": {
-                          "attrs": {},
-                          "system": {
-                            "createdAt": "2026-12-29T07:06:12.959Z",
-                            "updatedAt": "2026-12-29T07:06:12.959Z",
-                            "createdBy": "ai:claude",
-                            "updatedBy": "ai:claude",
-                            "revision": 1,
-                            "history": [
-                              {
-                                "at": "2026-12-29T07:06:12.959Z",
-                                "by": "ai:claude",
-                                "change": "create"
-                              }
-                            ]
-                          }
-                        },
-                        "style": {},
-                        "id": "01MB09XXK4ERP08D99DSS3XPEZ"
-                      },
-                      {
-                        "text": "It may need more than five hours a week",
-                        "children": [],
-                        "meta": {
-                          "attrs": {
-                            "Guess": true
-                          },
-                          "system": {
-                            "createdAt": "2026-12-29T07:06:12.959Z",
-                            "updatedAt": "2026-12-29T07:06:12.959Z",
-                            "createdBy": "ai:claude",
-                            "updatedBy": "ai:claude",
-                            "revision": 1,
-                            "history": [
-                              {
-                                "at": "2026-12-29T07:06:12.959Z",
-                                "by": "ai:claude",
-                                "change": "create"
-                              }
-                            ]
-                          }
-                        },
-                        "style": {},
-                        "id": "01MB09XXK4NN1Y3X1V8CQ8CZ2J"
-                      }
-                    ],
-                    "meta": {
-                      "attrs": {},
-                      "system": {
-                        "createdAt": "2026-12-29T07:06:12.959Z",
-                        "updatedAt": "2026-12-29T07:06:12.959Z",
-                        "createdBy": "ai:claude",
-                        "updatedBy": "ai:claude",
-                        "revision": 1,
-                        "history": [
-                          {
-                            "at": "2026-12-29T07:06:12.959Z",
-                            "by": "ai:claude",
-                            "change": "create"
-                          }
-                        ]
-                      }
-                    },
-                    "style": {},
-                    "id": "01MB09XXK4DWDXZR6A22HMQT3G"
+                    "id": "decide-together-14",
+                    "text": "Parking alone costs $50 a week.",
+                    "children": []
                   }
-                ],
-                "meta": {
-                  "attrs": {},
-                  "system": {
-                    "createdAt": "2026-12-29T07:06:12.959Z",
-                    "updatedAt": "2026-12-29T07:06:12.959Z",
-                    "createdBy": "ai:claude",
-                    "updatedBy": "ai:claude",
-                    "revision": 1,
-                    "history": [
-                      {
-                        "at": "2026-12-29T07:06:12.959Z",
-                        "by": "ai:claude",
-                        "change": "create"
-                      }
-                    ]
-                  }
-                },
-                "style": {},
-                "id": "01MB09XXK40N7HAX683PN10PV0"
+                ]
               },
               {
-                "text": "Tiny synthesizer for the browser",
-                "note": "Only an idea and a sketch.",
+                "id": "decide-together-15",
+                "text": "Train · 42 minutes",
                 "children": [
                   {
-                    "text": "For",
-                    "children": [
-                      {
-                        "text": "Completely new to me",
-                        "children": [],
-                        "meta": {
-                          "attrs": {},
-                          "system": {
-                            "createdAt": "2026-12-29T07:06:12.959Z",
-                            "updatedAt": "2026-12-29T07:06:12.959Z",
-                            "createdBy": "ai:claude",
-                            "updatedBy": "ai:claude",
-                            "revision": 1,
-                            "history": [
-                              {
-                                "at": "2026-12-29T07:06:12.959Z",
-                                "by": "ai:claude",
-                                "change": "create"
-                              }
-                            ]
-                          }
-                        },
-                        "style": {},
-                        "id": "01MB09XXK5SVB26EZ00DB4SCJW"
-                      },
-                      {
-                        "text": "Easy to show to others",
-                        "children": [],
-                        "meta": {
-                          "attrs": {},
-                          "system": {
-                            "createdAt": "2026-12-29T07:06:12.959Z",
-                            "updatedAt": "2026-12-29T07:06:12.959Z",
-                            "createdBy": "ai:claude",
-                            "updatedBy": "ai:claude",
-                            "revision": 1,
-                            "history": [
-                              {
-                                "at": "2026-12-29T07:06:12.959Z",
-                                "by": "ai:claude",
-                                "change": "create"
-                              }
-                            ]
-                          }
-                        },
-                        "style": {},
-                        "id": "01MB09XXK5A3XF2DNFB4BN6FPB"
-                      }
-                    ],
-                    "meta": {
-                      "attrs": {},
-                      "system": {
-                        "createdAt": "2026-12-29T07:06:12.959Z",
-                        "updatedAt": "2026-12-29T07:06:12.959Z",
-                        "createdBy": "ai:claude",
-                        "updatedBy": "ai:claude",
-                        "revision": 1,
-                        "history": [
-                          {
-                            "at": "2026-12-29T07:06:12.959Z",
-                            "by": "ai:claude",
-                            "change": "create"
-                          }
-                        ]
-                      }
-                    },
-                    "style": {},
-                    "id": "01MB09XXK4JS2BV89ZTK57JXZQ"
+                    "id": "decide-together-16",
+                    "text": "Five return trips cost $35.",
+                    "children": []
                   },
                   {
-                    "text": "Against",
-                    "children": [
-                      {
-                        "text": "Nothing exists yet",
-                        "children": [],
-                        "meta": {
-                          "attrs": {},
-                          "system": {
-                            "createdAt": "2026-12-29T07:06:12.959Z",
-                            "updatedAt": "2026-12-29T07:06:12.959Z",
-                            "createdBy": "ai:claude",
-                            "updatedBy": "ai:claude",
-                            "revision": 1,
-                            "history": [
-                              {
-                                "at": "2026-12-29T07:06:12.959Z",
-                                "by": "ai:claude",
-                                "change": "create"
-                              }
-                            ]
-                          }
-                        },
-                        "style": {},
-                        "id": "01MB09XXK5169BQ80Q71S5P171"
-                      },
-                      {
-                        "text": "Sound bugs are hard to find",
-                        "children": [],
-                        "meta": {
-                          "attrs": {
-                            "Guess": true
-                          },
-                          "system": {
-                            "createdAt": "2026-12-29T07:06:12.959Z",
-                            "updatedAt": "2026-12-29T07:06:12.959Z",
-                            "createdBy": "ai:claude",
-                            "updatedBy": "ai:claude",
-                            "revision": 1,
-                            "history": [
-                              {
-                                "at": "2026-12-29T07:06:12.959Z",
-                                "by": "ai:claude",
-                                "change": "create"
-                              }
-                            ]
-                          }
-                        },
-                        "style": {},
-                        "id": "01MB09XXK5GQW02MQGCRFCWMQ9"
-                      }
-                    ],
+                    "id": "decide-together-17",
+                    "text": "The walk may be longer in rain.",
                     "meta": {
-                      "attrs": {},
-                      "system": {
-                        "createdAt": "2026-12-29T07:06:12.959Z",
-                        "updatedAt": "2026-12-29T07:06:12.959Z",
-                        "createdBy": "ai:claude",
-                        "updatedBy": "ai:claude",
-                        "revision": 1,
-                        "history": [
-                          {
-                            "at": "2026-12-29T07:06:12.959Z",
-                            "by": "ai:claude",
-                            "change": "create"
-                          }
-                        ]
+                      "attrs": {
+                        "Guess": true
                       }
                     },
-                    "style": {},
-                    "id": "01MB09XXK5YQ12KMR4GA3Y9K5T"
+                    "children": []
                   }
-                ],
-                "meta": {
-                  "attrs": {},
-                  "system": {
-                    "createdAt": "2026-12-29T07:06:12.959Z",
-                    "updatedAt": "2026-12-29T07:06:12.959Z",
-                    "createdBy": "ai:claude",
-                    "updatedBy": "ai:claude",
-                    "revision": 1,
-                    "history": [
-                      {
-                        "at": "2026-12-29T07:06:12.959Z",
-                        "by": "ai:claude",
-                        "change": "create"
-                      }
-                    ]
-                  }
-                },
-                "style": {},
-                "id": "01MB09XXK43PBJTQBS2K6ZYZCC"
+                ]
               },
               {
-                "text": "Neither: rest this winter",
-                "note": "An option that is easily forgotten.",
+                "id": "decide-together-18",
+                "text": "Mix both · drive on late shifts",
                 "children": [
                   {
-                    "text": "For",
-                    "children": [
-                      {
-                        "text": "Last winter was exhausting",
-                        "children": [],
-                        "meta": {
-                          "attrs": {},
-                          "system": {
-                            "createdAt": "2026-12-29T07:06:12.959Z",
-                            "updatedAt": "2026-12-29T07:06:12.959Z",
-                            "createdBy": "ai:claude",
-                            "updatedBy": "ai:claude",
-                            "revision": 1,
-                            "history": [
-                              {
-                                "at": "2026-12-29T07:06:12.959Z",
-                                "by": "ai:claude",
-                                "change": "create"
-                              }
-                            ]
-                          }
-                        },
-                        "style": {},
-                        "id": "01MB09XXK5486SN7HAZBZQ9JKJ"
-                      }
-                    ],
-                    "meta": {
-                      "attrs": {},
-                      "system": {
-                        "createdAt": "2026-12-29T07:06:12.959Z",
-                        "updatedAt": "2026-12-29T07:06:12.959Z",
-                        "createdBy": "ai:claude",
-                        "updatedBy": "ai:claude",
-                        "revision": 1,
-                        "history": [
-                          {
-                            "at": "2026-12-29T07:06:12.959Z",
-                            "by": "ai:claude",
-                            "change": "create"
-                          }
-                        ]
-                      }
-                    },
-                    "style": {},
-                    "id": "01MB09XXK597RHGS32FNZ7H6CN"
-                  },
-                  {
-                    "text": "Against",
-                    "children": [
-                      {
-                        "text": "The photo sorter would wait another year",
-                        "children": [],
-                        "meta": {
-                          "attrs": {},
-                          "system": {
-                            "createdAt": "2026-12-29T07:06:12.959Z",
-                            "updatedAt": "2026-12-29T07:06:12.959Z",
-                            "createdBy": "ai:claude",
-                            "updatedBy": "ai:claude",
-                            "revision": 1,
-                            "history": [
-                              {
-                                "at": "2026-12-29T07:06:12.959Z",
-                                "by": "ai:claude",
-                                "change": "create"
-                              }
-                            ]
-                          }
-                        },
-                        "style": {},
-                        "id": "01MB09XXK5TYPXRPJSJF92RPZQ"
-                      }
-                    ],
-                    "meta": {
-                      "attrs": {},
-                      "system": {
-                        "createdAt": "2026-12-29T07:06:12.959Z",
-                        "updatedAt": "2026-12-29T07:06:12.959Z",
-                        "createdBy": "ai:claude",
-                        "updatedBy": "ai:claude",
-                        "revision": 1,
-                        "history": [
-                          {
-                            "at": "2026-12-29T07:06:12.959Z",
-                            "by": "ai:claude",
-                            "change": "create"
-                          }
-                        ]
-                      }
-                    },
-                    "style": {},
-                    "id": "01MB09XXK51WJGT1E729SSCXSH"
-                  }
-                ],
-                "meta": {
-                  "attrs": {},
-                  "system": {
-                    "createdAt": "2026-12-29T07:06:12.959Z",
-                    "updatedAt": "2026-12-29T07:06:12.959Z",
-                    "createdBy": "ai:claude",
-                    "updatedBy": "ai:claude",
-                    "revision": 1,
-                    "history": [
-                      {
-                        "at": "2026-12-29T07:06:12.959Z",
-                        "by": "ai:claude",
-                        "change": "create"
-                      }
-                    ]
-                  }
-                },
-                "style": {},
-                "id": "01MB09XXK52VJ0RDCS3SRKG5A0"
-              }
-            ],
-            "meta": {
-              "attrs": {},
-              "system": {
-                "createdAt": "2026-12-29T07:06:12.959Z",
-                "updatedAt": "2026-12-29T07:06:12.959Z",
-                "createdBy": "ai:claude",
-                "updatedBy": "ai:claude",
-                "revision": 1,
-                "history": [
-                  {
-                    "at": "2026-12-29T07:06:12.959Z",
-                    "by": "ai:claude",
-                    "change": "create"
+                    "id": "decide-together-19",
+                    "text": "One parking day plus four returns costs $38 before fuel.",
+                    "children": []
                   }
                 ]
               }
-            },
-            "style": {
-              "color": "#7c3aed"
-            },
-            "id": "01MB09XXK4HXF8M5D00T1HXV47"
+            ]
           },
           {
+            "id": "decide-together-20",
             "text": "Not known yet",
-            "note": "Each with the smallest step that answers it.",
             "children": [
               {
-                "text": "How much is left of the photo sorter?",
-                "note": "Step: one evening listing the open points.",
-                "children": [],
+                "id": "decide-together-21",
+                "text": "Time the walk on the next wet day.",
                 "meta": {
-                  "attrs": {},
-                  "system": {
-                    "createdAt": "2026-12-29T07:06:12.959Z",
-                    "updatedAt": "2026-12-29T07:06:12.959Z",
-                    "createdBy": "ai:claude",
-                    "updatedBy": "ai:claude",
-                    "revision": 1,
-                    "history": [
-                      {
-                        "at": "2026-12-29T07:06:12.959Z",
-                        "by": "ai:claude",
-                        "change": "create"
-                      }
-                    ]
+                  "attrs": {
+                    "Status": "Open"
                   }
                 },
-                "style": {},
-                "id": "01MB09XXK5QQGXZNXBNFYMZH0M"
+                "children": []
               },
               {
-                "text": "Would I enjoy working with sound?",
-                "note": "Step: make one tone play, then stop.",
-                "children": [],
-                "meta": {
-                  "attrs": {},
-                  "system": {
-                    "createdAt": "2026-12-29T07:06:12.959Z",
-                    "updatedAt": "2026-12-29T07:06:12.959Z",
-                    "createdBy": "ai:claude",
-                    "updatedBy": "ai:claude",
-                    "revision": 1,
-                    "history": [
-                      {
-                        "at": "2026-12-29T07:06:12.959Z",
-                        "by": "ai:claude",
-                        "change": "create"
-                      }
-                    ]
-                  }
-                },
-                "style": {},
-                "id": "01MB09XXK5R620SGNZRW4CW24A"
+                "id": "decide-together-22",
+                "text": "Record actual arrival times for ten commutes.",
+                "children": []
               }
-            ],
-            "meta": {
-              "attrs": {},
-              "system": {
-                "createdAt": "2026-12-29T07:06:12.959Z",
-                "updatedAt": "2026-12-29T07:06:12.959Z",
-                "createdBy": "ai:claude",
-                "updatedBy": "ai:claude",
-                "revision": 1,
-                "history": [
-                  {
-                    "at": "2026-12-29T07:06:12.959Z",
-                    "by": "ai:claude",
-                    "change": "create"
-                  }
-                ]
-              }
-            },
-            "style": {
-              "color": "#d97706"
-            },
-            "id": "01MB09XXK5GMM21DE4VVG7ET43"
+            ]
           },
           {
-            "text": "Decision",
-            "note": "You write this part, not the AI.",
-            "children": [
-              {
-                "text": "Finish the photo sorter, but only the three open points that my family needs",
-                "children": [],
-                "meta": {
-                  "attrs": {},
-                  "system": {
-                    "createdAt": "2026-12-29T07:06:12.959Z",
-                    "updatedAt": "2026-12-29T07:06:12.959Z",
-                    "createdBy": "ai:claude",
-                    "updatedBy": "ai:claude",
-                    "revision": 1,
-                    "history": [
-                      {
-                        "at": "2026-12-29T07:06:12.959Z",
-                        "by": "ai:claude",
-                        "change": "create"
-                      }
-                    ]
-                  }
-                },
-                "style": {},
-                "id": "01MB09XXK5X6NZNM323ZKZEJD1"
-              },
-              {
-                "text": "Reason: it is useful at once, and it has an end",
-                "children": [],
-                "meta": {
-                  "attrs": {},
-                  "system": {
-                    "createdAt": "2026-12-29T07:06:12.959Z",
-                    "updatedAt": "2026-12-29T07:06:12.959Z",
-                    "createdBy": "ai:claude",
-                    "updatedBy": "ai:claude",
-                    "revision": 1,
-                    "history": [
-                      {
-                        "at": "2026-12-29T07:06:12.959Z",
-                        "by": "ai:claude",
-                        "change": "create"
-                      }
-                    ]
-                  }
-                },
-                "style": {},
-                "id": "01MB09XXK5CM12B11C4MJSFN4A"
-              }
-            ],
-            "meta": {
-              "attrs": {
-                "Status": "Decided"
-              },
-              "system": {
-                "createdAt": "2026-12-29T07:06:12.959Z",
-                "updatedAt": "2026-12-29T07:06:12.959Z",
-                "createdBy": "ai:claude",
-                "updatedBy": "ai:claude",
-                "revision": 1,
-                "history": [
-                  {
-                    "at": "2026-12-29T07:06:12.959Z",
-                    "by": "ai:claude",
-                    "change": "create"
-                  }
-                ]
-              }
-            },
-            "style": {
-              "color": "#16a34a"
-            },
-            "id": "01MB09XXK5DJK94P74WX2DXE1T"
-          },
-          {
+            "id": "decide-together-23",
             "text": "Look back",
             "children": [
               {
-                "text": "At the end of February: did I still enjoy it in week three?",
-                "children": [],
-                "meta": {
-                  "attrs": {},
-                  "system": {
-                    "createdAt": "2026-12-29T07:06:12.959Z",
-                    "updatedAt": "2026-12-29T07:06:12.959Z",
-                    "createdBy": "ai:claude",
-                    "updatedBy": "ai:claude",
-                    "revision": 1,
-                    "history": [
-                      {
-                        "at": "2026-12-29T07:06:12.959Z",
-                        "by": "ai:claude",
-                        "change": "create"
-                      }
-                    ]
-                  }
-                },
-                "style": {},
-                "id": "01MB09XXK5BQAH34KFYFMKXNK7"
-              }
-            ],
-            "meta": {
-              "attrs": {},
-              "system": {
-                "createdAt": "2026-12-29T07:06:12.959Z",
-                "updatedAt": "2026-12-29T07:06:12.959Z",
-                "createdBy": "ai:claude",
-                "updatedBy": "ai:claude",
-                "revision": 1,
-                "history": [
-                  {
-                    "at": "2026-12-29T07:06:12.959Z",
-                    "by": "ai:claude",
-                    "change": "create"
-                  }
-                ]
-              }
-            },
-            "style": {
-              "color": "#0891b2"
-            },
-            "id": "01MB09XXK51TQAZBR4MFS89CBV"
-          }
-        ],
-        "meta": {
-          "attrs": {},
-          "system": {
-            "createdAt": "2026-12-29T07:06:12.959Z",
-            "updatedAt": "2026-12-29T07:06:12.959Z",
-            "createdBy": "ai:claude",
-            "updatedBy": "ai:claude",
-            "revision": 1,
-            "history": [
+                "id": "decide-together-24",
+                "text": "After ten trips, count arrivals before 9.",
+                "children": []
+              },
               {
-                "at": "2026-12-29T07:06:12.959Z",
-                "by": "ai:claude",
-                "change": "create"
+                "id": "decide-together-25",
+                "text": "If fewer than nine were on time, try the mixed plan.",
+                "children": []
               }
             ]
           }
+        ]
+      },
+      {
+        "id": "decide-together-26",
+        "text": "Your turn",
+        "style": {
+          "color": "#b45309"
         },
-        "style": {},
-        "id": "01MB09XXK41BADFX03BZ02D4HM"
-      }
-    ],
-    "meta": {
-      "attrs": {},
-      "system": {
-        "createdAt": "2026-12-29T07:06:12.959Z",
-        "updatedAt": "2026-12-29T07:06:12.959Z",
-        "createdBy": "ai:claude",
-        "updatedBy": "ai:claude",
-        "revision": 1,
-        "history": [
+        "collapsed": true,
+        "children": [
           {
-            "at": "2026-12-29T07:06:12.959Z",
-            "by": "ai:claude",
-            "change": "create"
+            "id": "decide-together-27",
+            "text": "Question · What exactly must I decide?",
+            "children": []
+          },
+          {
+            "id": "decide-together-28",
+            "text": "What matters",
+            "children": [
+              {
+                "id": "decide-together-29",
+                "text": "What is essential?",
+                "children": []
+              },
+              {
+                "id": "decide-together-30",
+                "text": "Which trade-off would I accept?",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "decide-together-31",
+            "text": "Options",
+            "children": [
+              {
+                "id": "decide-together-32",
+                "text": "A · Benefit, cost and risk",
+                "children": []
+              },
+              {
+                "id": "decide-together-33",
+                "text": "B · Benefit, cost and risk",
+                "children": []
+              },
+              {
+                "id": "decide-together-34",
+                "text": "What happens if I wait?",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "decide-together-35",
+            "text": "Not known yet",
+            "children": [
+              {
+                "id": "decide-together-36",
+                "text": "Mark a guess with Guess. What small test could settle it?",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "decide-together-37",
+            "text": "Decision",
+            "children": [
+              {
+                "id": "decide-together-38",
+                "text": "My choice and the reason",
+                "children": []
+              },
+              {
+                "id": "decide-together-39",
+                "text": "The first action and who will take it",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "decide-together-40",
+            "text": "Look back",
+            "children": [
+              {
+                "id": "decide-together-41",
+                "text": "When will I check? What would change my mind?",
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "decide-together-42",
+        "text": "Try it with AI",
+        "style": {
+          "color": "#7c3aed"
+        },
+        "collapsed": true,
+        "children": [
+          {
+            "id": "decide-together-43",
+            "text": "Work only in my copy. Ask me what matters most. Compare each option against that condition, flag guesses and suggest one small test. Wait for my decision, then record my reason and review date.",
+            "children": []
           }
         ]
       }
-    },
-    "style": {},
-    "id": "01MB09XXK4ZE93087ESQKS685N"
-  },
-  "groups": [],
-  "relations": [],
-  "views": [],
-  "settings": {},
-  "id": "01MB09XXK2B3NYQWCH2VC0P5JC"
+    ]
+  }
 }
